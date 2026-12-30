@@ -1,49 +1,31 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/aerospace-header.svg">
-    <img src="./assets/aerospace-header.svg" width="100%" alt="Devank Singh Chaudhary - aerospace, software, and space technology">
-  </picture>
+  <img src="./assets/aerospace-header.svg" width="100%" alt="A hand-drawn aerospace notebook illustration of a small satellite in orbit">
 </div>
 
 # Devank Singh Chaudhary
 
-**Curious about space. Building software. Learning in public.**
+> Always fascinated by space and space technology.
 
-I am fascinated by aerospace and space technology, and I use code to turn ambitious ideas into practical experiments.
+I'm especially interested in aerospace and the engineering behind things that fly. This is my corner of GitHub for learning, making things, and keeping track of the hours along the way.
 
-## Mission focus
-
-```text
-ORBITAL THINKING  //  SOFTWARE ENGINEERING  //  CONTINUOUS LEARNING
-```
-
-## Live telemetry
+## What I'm coding
 
 <div align="center">
   <a href="https://hackatime.hackclub.com/@devank">
     <img
-      src="https://github-readme-stats.hackclub.dev/api/wakatime?username=66196&api_domain=hackatime.hackclub.com&theme=swift&custom_title=Hackatime+Stats&layout=compact&cache_seconds=3600&langs_count=8"
-      alt="Hackatime language and activity statistics"
+      src="https://github-readme-stats.hackclub.dev/api/wakatime?username=66196&api_domain=hackatime.hackclub.com&theme=swift&custom_title=Coding+time&layout=compact&cache_seconds=3600&langs_count=8"
+      alt="Hackatime coding time and languages"
     />
   </a>
 </div>
 
-<div align="center">
-  <a href="https://hackatime.hackclub.com/@devank">
-    <img src="./assets/hackatime-badge.svg" width="180" alt="Hackatime profile for @devank">
-  </a>
-</div>
+## Activity
 
-## Activity heatmap
-
-<a href="https://heatmap.shymike.dev?id=66196&timezone=Asia%2FKolkata&labels=true&theme=dark&standalone=true" title="Open detailed Hackatime activity">
+<a href="https://heatmap.shymike.dev?id=66196&timezone=Asia%2FKolkata&labels=true&theme=dark&standalone=true" title="Open the detailed activity heatmap">
   <img
     src="https://heatmap.shymike.dev?id=66196&timezone=Asia%2FKolkata&labels=true&theme=dark"
     alt="Hackatime activity heatmap"
   />
 </a>
 
-## Find me
-
-- [GitHub](https://github.com/DevankSinghChaudhary)
-- [Hackatime](https://hackatime.hackclub.com/@devank)
+[Hackatime profile](https://hackatime.hackclub.com/@devank) · [GitHub repositories](https://github.com/DevankSinghChaudhary?tab=repositories)
