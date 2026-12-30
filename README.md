@@ -1,31 +1,29 @@
-<div align="center">
-  <img src="./assets/aerospace-header.svg" width="100%" alt="A hand-drawn aerospace notebook illustration of a small satellite in orbit">
-</div>
-
-# Devank Singh Chaudhary
+# HELLO
 
 > Always fascinated by space and space technology.
 
-I'm especially interested in aerospace and the engineering behind things that fly. This is my corner of GitHub for learning, making things, and keeping track of the hours along the way.
+<a href="https://hackatime.hackclub.com/">
+  <img
+    src="https://github-readme-stats.hackclub.dev/api/wakatime?username=66196&api_domain=hackatime.hackclub.com&theme=swift&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8"
+    alt="Hackatime Stats"
+  />
+</a>
 
-## What I'm coding
-
-<div align="center">
+<div>
   <a href="https://hackatime.hackclub.com/@devank">
     <img
-      src="https://github-readme-stats.hackclub.dev/api/wakatime?username=66196&api_domain=hackatime.hackclub.com&theme=swift&custom_title=Coding+time&layout=compact&cache_seconds=3600&langs_count=8"
-      alt="Hackatime coding time and languages"
+      src="./assets/button-hackatime-devank.svg"
+      width="120"
+      alt="Hackatime"
     />
   </a>
 </div>
 
-## Activity
+## HACKATIME HEATMAP
 
-<a href="https://heatmap.shymike.dev?id=66196&timezone=Asia%2FKolkata&labels=true&theme=dark&standalone=true" title="Open the detailed activity heatmap">
+<a href="https://heatmap.shymike.dev?id=66196&timezone=Asia%2FKolkata&labels=true&theme=dark&standalone=true" title="Click to view detailed data for each day!">
   <img
-    src="https://heatmap.shymike.dev?id=66196&timezone=Asia%2FKolkata&labels=true&theme=dark"
     alt="Hackatime activity heatmap"
+    src="https://heatmap.shymike.dev?id=66196&timezone=Asia%2FKolkata&labels=true&theme=dark"
   />
 </a>
-
-[Hackatime profile](https://hackatime.hackclub.com/@devank) · [GitHub repositories](https://github.com/DevankSinghChaudhary?tab=repositories)
