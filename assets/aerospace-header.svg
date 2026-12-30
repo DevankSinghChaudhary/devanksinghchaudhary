@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
+  <title id="title">Aerospace mission-control banner</title>
+  <desc id="description">An original deep-space scene with grid lines, orbital paths, stars, and a geometric spacecraft.</desc>
+  <rect width="1200" height="260" rx="18" fill="#090d18"/>
+  <g fill="none" stroke="#26324a" stroke-width="1">
+    <path d="M0 210H1200M0 170H1200M0 130H1200M0 90H1200M0 50H1200"/>
+    <path d="M80 260V0M160 260V0M240 260V0M320 260V0M400 260V0M480 260V0M560 260V0M640 260V0M720 260V0M800 260V0M880 260V0M960 260V0M1040 260V0M1120 260V0"/>
+  </g>
+  <circle cx="1010" cy="72" r="58" fill="#11182a" stroke="#69d2ff" stroke-width="2"/>
+  <circle cx="1010" cy="72" r="82" fill="none" stroke="#42617a" stroke-width="1" stroke-dasharray="5 9"/>
+  <ellipse cx="1010" cy="72" rx="112" ry="31" fill="none" stroke="#7c8db3" stroke-width="1.5" transform="rotate(-18 1010 72)"/>
+  <circle cx="888" cy="105" r="5" fill="#b9f4ff"/>
+  <g fill="#a9b9d3">
+    <circle cx="74" cy="52" r="1.5"/><circle cx="142" cy="92" r="1"/><circle cx="216" cy="38" r="1"/>
+    <circle cx="284" cy="184" r="1.5"/><circle cx="360" cy="66" r="1"/><circle cx="448" cy="116" r="1.5"/>
+    <circle cx="528" cy="42" r="1"/><circle cx="610" cy="174" r="1.5"/><circle cx="690" cy="82" r="1"/>
+    <circle cx="764" cy="38" r="1.5"/><circle cx="836" cy="146" r="1"/><circle cx="924" cy="210" r="1.5"/>
+    <circle cx="1088" cy="180" r="1"/><circle cx="1148" cy="42" r="1.5"/><circle cx="1164" cy="220" r="1"/>
+  </g>
+  <g transform="translate(52 62)">
+    <rect x="0" y="0" width="510" height="136" rx="12" fill="#0d1424" fill-opacity="0.92" stroke="#31415f"/>
+    <path d="M28 34H194" stroke="#69d2ff" stroke-width="3"/>
+    <circle cx="28" cy="34" r="5" fill="#69d2ff"/>
+    <text x="28" y="70" fill="#edf7ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="27" font-weight="700" letter-spacing="3">DEVANK / MISSION</text>
+    <text x="28" y="106" fill="#91a3c2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2">SPACE TECHNOLOGY // SOFTWARE // LEARNING</text>
+  </g>
+  <g transform="translate(800 175)">
+    <path d="M0 20L46 0L92 20L46 40Z" fill="#69d2ff"/>
+    <path d="M46 40L46 74M34 58L46 74L58 58" fill="none" stroke="#69d2ff" stroke-width="3"/>
+    <circle cx="46" cy="20" r="7" fill="#090d18"/>
+  </g>
+  <g fill="#69d2ff">
+    <rect x="1128" y="226" width="18" height="3"/><rect x="1150" y="226" width="18" height="3"/><rect x="1172" y="226" width="18" height="3"/>
+  </g>
+</svg>
