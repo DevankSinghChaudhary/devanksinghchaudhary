@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Flight dynamics sketch</title>
+  <desc id="desc">A dark technical plot showing a transfer trajectory, coordinate axes, and a line-drawn spacecraft.</desc>
+  <rect width="1200" height="250" fill="#111923"/>
+  <g fill="none" stroke="#263746" stroke-width="1">
+    <path d="M40 40H1160M40 80H1160M40 120H1160M40 160H1160M40 200H1160"/>
+    <path d="M80 20V220M160 20V220M240 20V220M320 20V220M400 20V220M480 20V220M560 20V220M640 20V220M720 20V220M800 20V220M880 20V220M960 20V220M1040 20V220M1120 20V220"/>
+  </g>
+  <text x="58" y="63" fill="#edf1e8" font-family="ui-monospace,monospace" font-size="20" letter-spacing="2">DEVANK / FLIGHT NOTES</text>
+  <text x="58" y="88" fill="#8da0a9" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5">SPACE TECHNOLOGY · AEROSPACE · CODE</text>
+  <path d="M58 105H340" stroke="#d4e56c" stroke-width="2"/>
+  <g fill="none" stroke="#d4e56c" stroke-width="1.5">
+    <path d="M690 190C755 165 756 60 882 55S1039 159 1104 80"/>
+    <path d="M698 194L1108 194M698 194V37" stroke="#78909a"/>
+    <path d="M755 190v8m65-8v8m65-8v8m65-8v8m65-8v8m65-8v8M690 160h8m-8-40h8m-8-40h8" stroke="#78909a"/>
+  </g>
+  <g fill="#d4e56c">
+    <circle cx="755" cy="165" r="3"/><circle cx="882" cy="55" r="3"/><circle cx="1104" cy="80" r="3"/>
+  </g>
+  <g transform="translate(882 55) rotate(-25)" fill="none" stroke="#f0f3ec" stroke-width="1.6">
+    <path d="M0-17L8 5L0 1L-8 5Z"/>
+    <path d="M-8-1h-12v10h12m16-10h12v10H8M0 1v14" stroke="#5dc2d5"/>
+  </g>
+  <g fill="#8da0a9" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1">
+    <text x="714" y="211">TRANSFER</text><text x="862" y="39">APOGEE</text><text x="1070" y="66">ORBIT</text>
+    <text x="58" y="207">01 — CURIOSITY, UNDER PROPULSION</text>
+  </g>
+  <path d="M58 218H392" stroke="#263746"/>
+</svg>
