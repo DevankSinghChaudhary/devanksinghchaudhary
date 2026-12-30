@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">Aerospace field notes</title>
+  <desc id="desc">A hand-drawn satellite and orbit study on warm paper, with measurement marks and a vermilion annotation.</desc>
+  <rect width="1200" height="250" fill="#eee8da"/>
+  <path d="M0 40H1200M0 210H1200" stroke="#d1c7b4"/>
+  <g fill="#625b50" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.4">
+    <text x="54" y="28">FIELD NOTES  /  DEVANK SINGH CHAUDHARY</text>
+    <text x="54" y="232">SPACE TECHNOLOGY — PERSONAL CURIOSITY — NOTES IN PROGRESS</text>
+  </g>
+  <text x="54" y="112" fill="#272722" font-family="Georgia,serif" font-size="42">A small study of orbit</text>
+  <text x="56" y="144" fill="#625b50" font-family="ui-monospace,monospace" font-size="11" letter-spacing="1">THE ENGINEERING IS PART OF THE WONDER.</text>
+  <path d="M56 164H390" stroke="#bd5238" stroke-width="2"/>
+  <g fill="none" stroke="#393b35" stroke-width="1.2">
+    <ellipse cx="875" cy="127" rx="190" ry="68" transform="rotate(-17 875 127)"/>
+    <circle cx="875" cy="127" r="42"/>
+    <path d="M834 127H916M875 86V168M846 98l58 58m0-58-58 58" stroke="#bdb29f"/>
+    <path d="M739 114h-20m20 0-8-8m8 8-8 8M1028 139h20m-20 0 8-8m-8 8 8 8" stroke="#bd5238"/>
+    <path d="M745 54v13m-6-7h12m241 117v13m-6-7h12"/>
+  </g>
+  <g transform="translate(1006 74) rotate(19)" stroke="#393b35" stroke-width="1.4">
+    <rect x="-13" y="-10" width="26" height="20" fill="#eee8da"/>
+    <path d="M-39-12h22v24h-22zm56 0h22v24H17z" fill="#bd5238"/>
+    <path d="M-39 0h22m34 0h22M0-10V-24m-5 0h10" fill="none"/>
+    <circle r="3" fill="#393b35"/>
+  </g>
+  <circle cx="731" cy="113" r="3" fill="#bd5238"/>
+  <text x="1063" y="191" fill="#625b50" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1">FIG. 01</text>
+  <path d="M1097 186h47" stroke="#393b35"/>
+</svg>
